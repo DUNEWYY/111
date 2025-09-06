@@ -1,0 +1,21 @@
+<div>
+  <div>
+    <header>
+      
+    </header>
+    <main>
+      <router-view v-slot="{ Component }">
+        <keep-alive :include="include">
+          <component :class="$route.name" :is="Component"></component>
+        </keep-alive>
+      </router-view>
+    </main>
+    <footer class="footer bg-base-100 text-base-content p-10">
+      <aside>
+        <a class="link" href="https://taojs.mcwxt.top">Tao.js</a><br>
+        <p>Copyright © 2025 All right reserved by MCWXT</p>
+      </aside>
+    </footer>
+  </div>
+  <drawer-side></drawer-side>
+</div>
